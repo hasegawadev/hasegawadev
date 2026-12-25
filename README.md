@@ -44,14 +44,6 @@ ECサイトの受注CSVから、配送伝票用のCSVと月次売上のExcelを�
 
 `Python` `JavaScript` `GitHub Actions`
 
-### [欧州サッカー トラッカー](https://github.com/hasegawadev/football-tracker)
-
-欧州6リーグ、CL、J1の日程を日本時間で確認できるWebアプリです。欧州の大会は、結果と順位表も表示します。
-
-`Python` `Streamlit`
-
-<img src="https://raw.githubusercontent.com/hasegawadev/football-tracker/HEAD/screenshots/schedule-pc.png" width="480" alt="欧州サッカー トラッカーの日程画面">
-
 ## Androidアプリ
 
 ### [WATCHPOINT](https://github.com/hasegawadev/watchpoint-showcase)
