@@ -26,7 +26,7 @@ ECサイトの受注CSVから、配送伝票用のCSVと月次売上のExcelを�
 
 `Python` `pandas` `openpyxl` `Tkinter`
 
-<img src="https://github.com/user-attachments/assets/f97e191f-21fc-459a-bc1e-d7dc4b351785" width="480" alt="EC受注データ変換ツールの画面">
+<img src="https://raw.githubusercontent.com/hasegawadev/ec-order-tool/HEAD/screenshot.png" width="480" alt="EC受注データ変換ツールの画面">
 
 ## Webアプリ・拡張機能
 
